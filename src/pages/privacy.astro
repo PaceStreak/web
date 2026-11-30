@@ -68,7 +68,7 @@ const collected = [
           it at any time. There is no analytics, no advertising and no selling
           of data. The only third-party code that runs in your browser is
           Cloudflare Turnstile in the app's sign-up, sign-in and
-          password-reset forms, which exists only to stop automated abuse of
+          account-recovery forms, which exists only to stop automated abuse of
           those forms. The only outside service that learns anything from
           what you log is Open Food Facts, which is sent a product barcode
           when you look one up, and nothing about you. See Service providers
@@ -129,7 +129,7 @@ const collected = [
           </li>
         </ul>
         <p>
-          Cloudflare Turnstile, on the sign-up, sign-in and password-reset
+          Cloudflare Turnstile, on the sign-up, sign-in and account-recovery
           forms, runs in a frame from Cloudflare's own domain; see Service
           providers below.
         </p>
@@ -278,11 +278,12 @@ const collected = [
             security notices, and the reminders, summaries and milestone
             emails you keep on. It sees the email address and the message
             content, nothing else about your account. We send no newsletters
-            and no marketing email. If you turn on the monthly or weekly
-            backup email (off by default, and the app asks you to confirm),
-            that message carries a zip of your whole export, so Brevo
-            handles it in transit and it then sits in your inbox like any
-            other email.
+            and no marketing email. The monthly or weekly backup email is
+            off by default and, when on, links into the app without any of
+            your data. Only if you also choose to attach the export (a
+            second opt-in the app asks you to confirm) does that message
+            carry a zip of your whole export, so Brevo handles it in transit
+            and it then sits in your inbox like any other email.
           </li>
           <li>
             <strong>Neon</strong> holds one backup: a full copy of the
@@ -363,6 +364,7 @@ const collected = [
             and how long they last, before it happens.
           </li>
           <li>Import and export files are deleted within a week of being made.</li>
+          <li>Messages in your in-app inbox are deleted 180 days after they arrive.</li>
           <li>Failed sign-in records and crash reports are kept for 30 days.</li>
           <li>Operational server logs are kept for a short period and then rotated away.</li>
         </ul>
@@ -383,8 +385,9 @@ const collected = [
             <strong>Object or restrict:</strong> turn off social features,
             gamification, reminders, push and email by category, and revoke
             the calendar link, a coach's access or a buddy at any time. The
-            backup reminder (monthly or weekly) is off unless you turn it on, and it
-            links into the app rather than carrying any of your data.
+            backup reminder (monthly or weekly) is off unless you turn it on,
+            and it links into the app rather than carrying any of your data,
+            unless you separately choose to have the export attached.
           </li>
           <li>
             For anything else, including a question about how your data is
