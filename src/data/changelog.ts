@@ -17,14 +17,22 @@ export const released = true;
 
 export const releases: Release[] = [
   {
-    date: "2026-10-19",
-    title: "Sign-in codes, quieter email and a faster API",
+    date: "2026-10-20",
+    title: "Sign-in codes, updated terms and open source again",
     items: [
       { area: "Security", text: "Signing in with a password now asks for a 6-digit code from your email. Tick \"Trust this device for 30 days\" to skip it on your own devices; an authenticator app or a passkey replaces it." },
-      { area: "Security", text: "Any account can make recovery codes now, with or without an authenticator app. Each works once, in place of any sign-in code. Settings, then Security." },
+      { area: "Security", text: "Signing up no longer sends an email of its own: the first sign-in code confirms your address." },
       { area: "Email", text: "Milestone emails for long streaks, records and every fifth level, which you can turn off. A habit's name never appears in an email subject or a push title. Still no newsletters and no marketing email." },
-      { area: "App", text: "The API moved to Cloudflare's network, so most screens load noticeably faster." },
+      { area: "Your data", text: "The privacy policy and terms were updated to match how PaceStreak now runs: who processes your data and where, the backup window, cookies, sign-in codes and trusted devices, and the open-source licence. Every account is asked to accept them again." },
       { area: "Your data", text: "PaceStreak is open source again: the API, the app and the websites are public on GitHub under AGPL-3.0." },
+    ],
+  },
+  {
+    date: "2026-10-19",
+    title: "Recovery codes for everyone, a faster API and nightly backups",
+    items: [
+      { area: "Security", text: "Any account can make recovery codes now, with or without an authenticator app. Each works once, in place of any sign-in code. Settings, then Security." },
+      { area: "App", text: "The API moved to Cloudflare's network, so most screens load noticeably faster." },
       { area: "Your data", text: "A full copy of the database is now taken off-site every night, on top of the restore history." },
     ],
   },
