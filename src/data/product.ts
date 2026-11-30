@@ -522,8 +522,8 @@ export const featureGroups: FeatureGroup[] = [
         body: "The API, the app and the websites are public on GitHub under AGPL-3.0, so every claim on this page can be checked against the code.",
       },
       {
-        title: "No third parties at all",
-        body: "No analytics, no trackers, no font CDNs, no embedded widgets. A content security policy makes the browser refuse them.",
+        title: "No third-party tracking",
+        body: "No analytics, no trackers, no font CDNs. A content security policy makes the browser refuse them. The one exception is Cloudflare Turnstile, a bot check on the app's sign-up, sign-in and account-recovery forms.",
       },
     ],
   },

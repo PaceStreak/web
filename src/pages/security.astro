@@ -61,7 +61,7 @@ const layers = [
 
 <Base
   title="Security and privacy — PaceStreak"
-  description="How PaceStreak protects accounts and training data: 16-character passwords, email codes at sign-in, optional authenticator apps and passkeys, recovery codes, rotating refresh tokens, nightly backups and no third parties."
+  description="How PaceStreak protects accounts and training data: 16-character passwords, email codes at sign-in, optional authenticator apps and passkeys, recovery codes, rotating refresh tokens, nightly backups and no third-party tracking."
   path="/security"
 >
   <section class="py-16 sm:py-20">
@@ -97,11 +97,18 @@ const layers = [
     <div class="wrap max-w-3xl prose-page">
       <h2>No third parties, enforced</h2>
       <p>
-        No analytics, no tracking pixels, no advertising, no font CDN, no
-        embedded widgets, on this site, on the blog or in the app. Every site
-        ships a content security policy of <code>default-src 'self'</code>, so
-        the browser refuses to load anything from anywhere else. If someone
-        added a tracker by mistake, it wouldn't run.
+        No analytics, no tracking pixels, no advertising and no font CDN, on
+        this site, on the blog or in the app. Every site ships a content
+        security policy of <code>default-src 'self'</code>, so the browser
+        refuses to load anything from anywhere else. If someone added a
+        tracker by mistake, it wouldn't run.
+      </p>
+      <p>
+        There is one exception, in the app only. Cloudflare Turnstile, a bot
+        check on the sign-up, sign-in and account-recovery forms, is allowed
+        from <code>challenges.cloudflare.com</code> and nowhere else. It is
+        the only embedded widget anywhere, and it exists to stop scripts from
+        mass-creating accounts or flooding inboxes with reset emails.
       </p>
 
       <h2>Email that stays quiet</h2>
