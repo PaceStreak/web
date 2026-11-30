@@ -21,7 +21,8 @@ const image = new URL(ogImage ?? "/brand/social/og.png", site).href;
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{title}</title>
 <meta name="description" content={description} />
-<link rel="canonical" href={canonical} />
+{/* A 404 has no canonical URL: pointing one at /404 contradicts noindex. */}
+{!noindex && <link rel="canonical" href={canonical} />}
 {noindex && <meta name="robots" content="noindex" />}
 
 <meta name="theme-color" content="#0a0a0b" />
