@@ -4,7 +4,7 @@
     {
       "identifier": "urn:air:pacestreak:web:site-guide",
       "displayName": "PaceStreak site guide",
-      "description": "What PaceStreak is and where each part of the site is: features, streak rules, privacy, security, FAQ, changelog and blog. Read-only; PaceStreak offers no agent API.",
+      "description": "What PaceStreak is and where each part of the site is: features, streak rules, privacy, security, FAQ, changelog and blog. Read-only. The API at api.pacestreak.com exists to serve the PaceStreak app; there is no public agent API and no API-key program, though its OpenAPI reference is published at https://docs.pacestreak.com/api.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://www.pacestreak.com/llms.txt",
       "representativeQueries": [
