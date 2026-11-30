@@ -17,6 +17,20 @@ export const released = true;
 
 export const releases: Release[] = [
   {
+    date: "2026-12-01",
+    title: "Nothing lost offline, tidier lists and a clearer privacy policy",
+    items: [
+      { area: "App", text: "Weigh-ins, habit days, journal entries and other things saved offline now wait and try again when the server has a bad moment, instead of being dropped." },
+      { area: "Habits", text: "Reorder your habits within each part of the day." },
+      { area: "Food", text: "Edit or delete a saved food, with Undo." },
+      { area: "Streaks", text: "Remove a pause that hasn't started yet, or one you started in the last 24 hours." },
+      { area: "Social", text: "See a challenge before you join it with its code." },
+      { area: "App", text: "Large GPX, FIT and CSV files now finish importing in the background; the inbox tells you when they're done." },
+      { area: "Social", text: "Global leaderboards and how rare each achievement is now refresh every hour." },
+      { area: "Your data", text: "The privacy policy now says how long the in-app inbox keeps messages (180 days), that the backup email carries your export only if you choose to attach it, and which forms use Cloudflare Turnstile. Every account is asked to accept it again." },
+    ],
+  },
+  {
     date: "2026-10-20",
     title: "Sign-in codes, updated terms and open source again",
     items: [
