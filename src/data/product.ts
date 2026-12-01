@@ -323,7 +323,7 @@ export const featureGroups: FeatureGroup[] = [
       },
       {
         title: "Body, privately",
-        body: "Weigh in as often as you like: after waking, before or after training, before bed. A 7-day trend with the change in kilos and percent, an optional goal with small milestones and a projected date, and measurements. Progress photos stay on your phone and are never uploaded. None of it is shared, ranked or rewarded.",
+        body: "Weigh in as often as you like: after waking, before or after training, before bed. A 7-day trend with the change in kilos and percent, an optional goal with small milestones and a projected date, and measurements. Progress photos stay on your phone unless you turn on backup, which only you can ever open. None of it is shared, ranked or rewarded.",
       },
     ],
   },
