@@ -29,10 +29,12 @@ jobs:
         with:
           persist-credentials: false
 
+      # The version Cloudflare Pages builds with (.node-version), so CI runs the
+      # same Node and npm majors as the production build.
       - name: Set up Node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: "22"
+          node-version-file: .node-version
           cache: npm
 
       # `npm ci` installs exactly the lockfile and fails if it has drifted from
